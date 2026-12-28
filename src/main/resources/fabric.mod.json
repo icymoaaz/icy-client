@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "icyclient",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Icy Client",
   "description": "FPS and coordinates HUD with an editor on Right Shift.",
   "environment": "client",

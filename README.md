@@ -12,7 +12,7 @@
 
 ## التشغيل
 نزّل Fabric Loader لـ 1.21.11، وحط في فولدر `mods`:
-- `icy-client-1.0.0.jar`
+- `icy-client-1.0.1.jar`
 - Fabric API لـ 1.21.11
 
 اضغط Right Shift جوه اللعبة.
