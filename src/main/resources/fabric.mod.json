@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "icyclient",
+  "version": "1.0.0",
+  "name": "Icy Client",
+  "description": "FPS and coordinates HUD with an editor on Right Shift.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.icyclient.IcyClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
